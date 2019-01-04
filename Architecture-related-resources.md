@@ -1,0 +1,5 @@
+* [Martin Fowler on Microservices](http://martinfowler.com/articles/microservices.html)
+* [Reactive Manifesto](http://www.reactivemanifesto.org/)
+* [12 factors](http://12factor.net/)
+* [RESTful API modeling language](http://raml.org/)
+* [Resource oriented client architecture](http://roca-style.org/)
